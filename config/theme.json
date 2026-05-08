@@ -1,0 +1,11 @@
+{
+  "theme": "dark",
+  "primaryColor": "#7C3AED",
+  "secondaryColor": "#A855F7",
+  "radius": "1.5rem",
+  "animation": true,
+  "glassmorphism": true,
+  "cursorGlow": true,
+  "noiseTexture": true,
+  "motionReduceMobile": true
+}
